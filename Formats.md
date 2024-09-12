@@ -1,1 +1,0 @@
-This section will show off examples of using the different formats with Shadocal.
